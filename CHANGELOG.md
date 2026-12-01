@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. Dates are displayed in UTC.
 
+#### [v1.7.0](https://github.com/emit-sds/emit-sds-l1a/compare/v1.6.1...v1.7.0)
+
+> 1 December 2026
+
+* Environment an dependency updates by @adamchlus in https://github.com/emit-sds/emit-sds-l1a/pull/18
+
 #### [v1.6.1](https://github.com/emit-sds/emit-sds-l1a/compare/v1.6.0...v1.6.1)
 
 > 3 September 2026
