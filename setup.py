@@ -11,7 +11,7 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="emit_sds_l1a",
-    version="1.6.1",
+    version="1.7.0",
     author="Winston Olson-Duvall",
     author_email="winston.olson-duvall@jpl.nasa.gov",
     description="""
@@ -26,9 +26,9 @@ setuptools.setup(
         "License :: OSI Approved :: Apache Software License",
         "Operating System :: OS Independent",
     ],
-    python_requires=">=3.10",
+    python_requires=">=3.11",
     install_requires=[
-        "ait-core==2.5.2",
+        "ait-core==3.1.1",
         "h5netcdf>=1.7.3",
         "matplotlib>=3.10.7",
         "numpy>=2.2.6",
